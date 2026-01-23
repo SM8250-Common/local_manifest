@@ -3,7 +3,7 @@
 ### Init LineageOS Manifest
 
 ```
-repo init -u https://github.com/LineageOS/android.git -b lineage-23.0 --git-lfs
+repo init -u https://github.com/LineageOS/android.git -b lineage-23.1 --git-lfs
 ```
 
 ### Clone Repository

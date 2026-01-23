@@ -5,28 +5,23 @@
     <remote name="github" fetch="https://github.com/SM8250-Common" />
     <remote name="gitlab" fetch="https://gitlab.com/bijoyv9" />
 
-    <!-- Device Tree -->
-    <project path="device/realme/spartan" name="android_device_realme_spartan" revision="lineage-23.0" remote="github" />
-
-    <!-- Device Common -->
-    <project path="device/realme/sm8250-common" name="android_device_realme_sm8250-common" revision="lineage-23.0" remote="github" />
-
-    <!-- Kernel Tree -->
-    <project path="kernel/realme/sm8250" name="android_kernel_realme_sm8250" revision="lineage-23.0" remote="github" />
+    <!-- Device -->
+    <project path="device/realme/spartan" name="android_device_realme_spartan" revision="lineage-23.1" remote="github" />
+    <project path="device/realme/sm8250-common" name="android_device_realme_sm8250-common" revision="lineage-23.1" remote="github" />
 
     <!-- Hardware -->
-    <project path="hardware/oplus" name="android_hardware_oplus" revision="lineage-23.0" remote="github" />
+    <project path="hardware/oplus" name="android_hardware_oplus" revision="lineage-23.1" remote="github" />
+    <project path="hardware/dolby" name="android_hardware_dolby" revision="lineage-23.1" remote="github" />
+
+    <!-- Kernel -->
+    <project path="kernel/realme/sm8250" name="android_kernel_realme_sm8250" revision="lineage-23.1" remote="github" />
+
+    <!-- Packages -->
+    <project path="packages/apps/RealmeAddons" name="android_packages_apps_RealmeAddons" revision="lineage-23.1" remote="github" />
 
     <!-- Vendor -->
-    <project path="vendor/realme/spartan" name="proprietary_vendor_realme_spartan" revision="lineage-23.0" remote="gitlab" />
-
-    <!-- Vendor Common -->
-    <project path="vendor/realme/sm8250-common" name="proprietary_vendor_realme_sm8250-common" revision="lineage-23.0" remote="gitlab" />
-
-    <!-- Oplus Camera -->
-    <project path="vendor/oplus/camera" name="proprietary_vendor_oplus_camera" revision="lineage-23.0" remote="gitlab" />
-
-    <!-- Realme Addons -->
-    <project path="packages/apps/RealmeAddons" name="android_packages_apps_RealmeAddons" revision="lineage-23.0" remote="github" />
+    <project path="vendor/realme/spartan" name="proprietary_vendor_realme_spartan" revision="lineage-23.1" remote="gitlab" />
+    <project path="vendor/realme/sm8250-common" name="proprietary_vendor_realme_sm8250-common" revision="lineage-23.1" remote="gitlab" />
+    <project path="vendor/oplus/camera" name="proprietary_vendor_oplus_camera" revision="lineage-23.1" remote="gitlab" />
 
 </manifest>
